@@ -1,0 +1,81 @@
+============================================================
+第二阶段：房源采集与 CSV 数据存储
+============================================================
+第 1  页  status=200  URL=http://www.bspider.top/anjuke/
+        本页条数=60  累计条数=60
+        下一页 href='?page=2'
+        urljoin 补全后=http://www.bspider.top/anjuke/?page=2
+        请求失败（第 1 次）：ConnectionError(ReadTimeoutError("HTTPConnectionPool(host='www.bspider.top', port=80): Read timed out."))，等待后重试
+第 2  页  status=200  URL=http://www.bspider.top/anjuke/?page=2
+        本页条数=60  累计条数=120
+        下一页 href='?page=3'
+        urljoin 补全后=http://www.bspider.top/anjuke/?page=3
+        请求失败（第 1 次）：ConnectionError(ReadTimeoutError("HTTPConnectionPool(host='www.bspider.top', port=80): Read timed out."))，等待后重试
+第 3  页  status=200  URL=http://www.bspider.top/anjuke/?page=3
+        本页条数=60  累计条数=180
+        下一页 href='?page=4'
+        urljoin 补全后=http://www.bspider.top/anjuke/?page=4
+第 4  页  status=200  URL=http://www.bspider.top/anjuke/?page=4
+        本页条数=60  累计条数=240
+        下一页 href='?page=5'
+        urljoin 补全后=http://www.bspider.top/anjuke/?page=5
+第 5  页  status=200  URL=http://www.bspider.top/anjuke/?page=5
+        本页条数=60  累计条数=300
+        下一页 href='?page=6'
+        urljoin 补全后=http://www.bspider.top/anjuke/?page=6
+第 6  页  status=200  URL=http://www.bspider.top/anjuke/?page=6
+        本页条数=60  累计条数=360
+        下一页 href='?page=7'
+        urljoin 补全后=http://www.bspider.top/anjuke/?page=7
+第 7  页  status=200  URL=http://www.bspider.top/anjuke/?page=7
+        本页条数=60  累计条数=420
+        下一页 href='?page=8'
+        urljoin 补全后=http://www.bspider.top/anjuke/?page=8
+        请求失败（第 1 次）：ConnectionError(ReadTimeoutError("HTTPConnectionPool(host='www.bspider.top', port=80): Read timed out."))，等待后重试
+第 8  页  status=200  URL=http://www.bspider.top/anjuke/?page=8
+        本页条数=60  累计条数=480
+        下一页 href='?page=9'
+        urljoin 补全后=http://www.bspider.top/anjuke/?page=9
+第 9  页  status=200  URL=http://www.bspider.top/anjuke/?page=9
+        本页条数=60  累计条数=540
+        下一页 href='?page=10'
+        urljoin 补全后=http://www.bspider.top/anjuke/?page=10
+        请求失败（第 1 次）：ConnectionError(ReadTimeoutError("HTTPConnectionPool(host='www.bspider.top', port=80): Read timed out."))，等待后重试
+第 10 页  status=200  URL=http://www.bspider.top/anjuke/?page=10
+        本页条数=60  累计条数=600
+下一页按钮已禁用（未找到 a.next.next-active），到达末页，采集结束
+------------------------------------------------------------
+成功采集页数：10
+采集记录数：600
+完全相同的重复记录数：102（本次全部保存，未做去重）
+已保存 CSV：D:\数据采集与处理\大数据采集与处理-学生实验环境\workspace\lab02\data\houseinfo.csv
+------------------------------------------------------------
+CSV数据行数（不含表头）：600
+表头：title,house,address,struct,area,floor,maketime,price
+样本1（第一条）：
+    title     = 万科物业自营 南坪六公里金域翰林 三号线精装正三房带家具电器
+    house     = 万科金域学府翰林菁华里
+    address   = 南岸学府大道二塘路59号
+    struct    = 3室2厅1卫
+    area      = 89.9㎡
+    floor     = 低层(共27层)
+    maketime  = 2019年建造
+    price     = 16465元/㎡
+样本2（跨页：第 2 页第 1 条，即第 61 条）：
+    title     = 万科物业自营 朝中庭 业主诚心出售
+    house     = 万科金域学府翰林菁华里
+    address   = 南岸学府大道二塘路59号
+    struct    = 3室2厅1卫
+    area      = 85.7㎡
+    floor     = 低层(共27层)
+    maketime  = 2018年建造
+    price     = 16914元/㎡
+样本3（最后一条）：
+    title     = 恒大照母山 精装3房 内圈位置 户型方正 拎包即住 诚意出售
+    house     = 恒大照母山山水城
+    address   = 渝北照母山恒康路9号
+    struct    = 3室2厅1卫
+    area      = 90.2㎡
+    floor     = 低层(共32层)
+    maketime  = 2015年建造
+    price     = 15530元/㎡
