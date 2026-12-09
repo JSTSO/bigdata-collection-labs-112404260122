@@ -1,0 +1,380 @@
+2026-12-08 08:30:15 [scrapy.utils.log] INFO: Scrapy 2.19.0 started (bot: shici)
+2026-12-08 08:30:15 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.1.3',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.5.0',
+ 'parsel': '1.11.0',
+ 'w3lib': '2.4.1',
+ 'Twisted': '26.4.0',
+ 'Python': '3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]',
+ 'pyOpenSSL': '26.4.0 (OpenSSL 4.0.2 25 Aug 2026)',
+ 'cryptography': '50.0.1',
+ 'Platform': 'Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39'}
+2026-12-08 08:30:15 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-08 08:30:15 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.remote_control.RemoteControl']
+2026-12-08 08:30:15 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'shici',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'logs/phase4.log',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'shici.spiders',
+ 'SPIDER_MODULES': ['shici.spiders'],
+ 'TELNETCONSOLE_ENABLED': 'False'}
+2026-12-08 08:30:15 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-08 08:30:15 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware',
+ 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
+2026-12-08 08:30:15 [scrapy.middleware] INFO: Enabled item pipelines:
+['shici.pipelines.MySQLPipeline']
+2026-12-08 08:30:15 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: MySQLPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.open_spider)
+
+2026-12-08 08:30:15 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: MySQLPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.close_spider)
+
+2026-12-08 08:30:15 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: MySQLPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.process_item)
+
+2026-12-08 08:30:15 [scrapy.core.engine] INFO: Spider opened
+2026-12-08 08:30:15 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-08 08:30:15 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 35171 (job 14442-8aa86dcb95c24e6dbbf24cab65883380)
+2026-12-08 08:30:31 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-08 08:30:31 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 3560,
+ 'downloader/request_count': 12,
+ 'downloader/request_method_count/GET': 12,
+ 'downloader/response_bytes': 94851,
+ 'downloader/response_count': 12,
+ 'downloader/response_status_count/200': 11,
+ 'downloader/response_status_count/301': 1,
+ 'elapsed_time_seconds': 15.781979561999833,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 12, 8, 8, 30, 31, 203917, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 306023,
+ 'httpcompression/response_count': 11,
+ 'item_scraped_count': 10,
+ 'items_per_minute': 40.0,
+ 'log_count/INFO': 3,
+ 'memusage/max': 81788928,
+ 'memusage/startup': 81788928,
+ 'request_depth_max': 1,
+ 'response_received_count': 11,
+ 'responses_per_minute': 44.0,
+ 'scheduler/dequeued': 12,
+ 'scheduler/dequeued/memory': 12,
+ 'scheduler/enqueued': 12,
+ 'scheduler/enqueued/memory': 12,
+ 'start_time': datetime.datetime(2026, 12, 8, 8, 30, 15, 421937, tzinfo=datetime.timezone.utc)}
+2026-12-08 08:30:31 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-12-08 08:32:51 [scrapy.utils.log] INFO: Scrapy 2.19.0 started (bot: shici)
+2026-12-08 08:32:51 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.1.3',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.5.0',
+ 'parsel': '1.11.0',
+ 'w3lib': '2.4.1',
+ 'Twisted': '26.4.0',
+ 'Python': '3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]',
+ 'pyOpenSSL': '26.4.0 (OpenSSL 4.0.2 25 Aug 2026)',
+ 'cryptography': '50.0.1',
+ 'Platform': 'Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39'}
+2026-12-08 08:32:51 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-08 08:32:51 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.remote_control.RemoteControl']
+2026-12-08 08:32:51 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'shici',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'FEED_EXPORT_FIELDS': 'name,author,content',
+ 'LOG_FILE': 'logs/phase4.log',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'shici.spiders',
+ 'SPIDER_MODULES': ['shici.spiders'],
+ 'TELNETCONSOLE_ENABLED': 'False'}
+2026-12-08 08:32:51 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-08 08:32:51 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware',
+ 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
+2026-12-08 08:32:51 [scrapy.middleware] INFO: Enabled item pipelines:
+['shici.pipelines.MySQLPipeline']
+2026-12-08 08:32:51 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: MySQLPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.open_spider)
+
+2026-12-08 08:32:51 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: MySQLPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.close_spider)
+
+2026-12-08 08:32:51 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: MySQLPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.process_item)
+
+2026-12-08 08:32:51 [scrapy.core.engine] INFO: Spider opened
+2026-12-08 08:32:51 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-08 08:32:51 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 43531 (job 14710-98d6ea4133c647398e1aaa49c210e972)
+2026-12-08 08:33:07 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-08 08:33:07 [scrapy.extensions.feedexport] INFO: Stored json feed (10 items) in: data/tangshi_mysql.json
+2026-12-08 08:33:07 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 3560,
+ 'downloader/request_count': 12,
+ 'downloader/request_method_count/GET': 12,
+ 'downloader/response_bytes': 94815,
+ 'downloader/response_count': 12,
+ 'downloader/response_status_count/200': 11,
+ 'downloader/response_status_count/301': 1,
+ 'elapsed_time_seconds': 15.733938916000625,
+ 'feedexport/success_count/FileFeedStorage': 1,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 12, 8, 8, 33, 7, 179807, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 306023,
+ 'httpcompression/response_count': 11,
+ 'item_scraped_count': 10,
+ 'items_per_minute': 40.0,
+ 'log_count/INFO': 3,
+ 'memusage/max': 82264064,
+ 'memusage/startup': 82264064,
+ 'request_depth_max': 1,
+ 'response_received_count': 11,
+ 'responses_per_minute': 44.0,
+ 'scheduler/dequeued': 12,
+ 'scheduler/dequeued/memory': 12,
+ 'scheduler/enqueued': 12,
+ 'scheduler/enqueued/memory': 12,
+ 'start_time': datetime.datetime(2026, 12, 8, 8, 32, 51, 445868, tzinfo=datetime.timezone.utc)}
+2026-12-08 08:33:07 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-12-08 08:37:02 [scrapy.utils.log] INFO: Scrapy 2.19.0 started (bot: shici)
+2026-12-08 08:37:02 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.1.3',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.5.0',
+ 'parsel': '1.11.0',
+ 'w3lib': '2.4.1',
+ 'Twisted': '26.4.0',
+ 'Python': '3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]',
+ 'pyOpenSSL': '26.4.0 (OpenSSL 4.0.2 25 Aug 2026)',
+ 'cryptography': '50.0.1',
+ 'Platform': 'Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39'}
+2026-12-08 08:37:02 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-08 08:37:02 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.remote_control.RemoteControl']
+2026-12-08 08:37:02 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'shici',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'FEED_EXPORT_FIELDS': 'name,author,content',
+ 'LOG_FILE': 'logs/phase4.log',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'shici.spiders',
+ 'SPIDER_MODULES': ['shici.spiders'],
+ 'TELNETCONSOLE_ENABLED': 'False'}
+2026-12-08 08:37:03 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-08 08:37:03 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware',
+ 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
+2026-12-08 08:37:03 [scrapy.middleware] INFO: Enabled item pipelines:
+['shici.pipelines.MySQLPipeline']
+2026-12-08 08:37:03 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: MySQLPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.open_spider)
+
+2026-12-08 08:37:03 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: MySQLPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.close_spider)
+
+2026-12-08 08:37:03 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: MySQLPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.process_item)
+
+2026-12-08 08:37:03 [scrapy.core.engine] INFO: Spider opened
+2026-12-08 08:37:03 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-08 08:37:03 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 37019 (job 15164-9a562182e77947238b94c4d01b6fabb4)
+2026-12-08 08:37:17 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-08 08:37:17 [scrapy.extensions.feedexport] INFO: Stored json feed (10 items) in: data/tangshi_mysql.json
+2026-12-08 08:37:17 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 3560,
+ 'downloader/request_count': 12,
+ 'downloader/request_method_count/GET': 12,
+ 'downloader/response_bytes': 95109,
+ 'downloader/response_count': 12,
+ 'downloader/response_status_count/200': 11,
+ 'downloader/response_status_count/301': 1,
+ 'elapsed_time_seconds': 14.873578130000169,
+ 'feedexport/success_count/FileFeedStorage': 1,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 12, 8, 8, 37, 17, 952356, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 306023,
+ 'httpcompression/response_count': 11,
+ 'item_scraped_count': 10,
+ 'items_per_minute': 42.857142857142854,
+ 'log_count/INFO': 3,
+ 'memusage/max': 81502208,
+ 'memusage/startup': 81502208,
+ 'request_depth_max': 1,
+ 'response_received_count': 11,
+ 'responses_per_minute': 47.14285714285714,
+ 'scheduler/dequeued': 12,
+ 'scheduler/dequeued/memory': 12,
+ 'scheduler/enqueued': 12,
+ 'scheduler/enqueued/memory': 12,
+ 'start_time': datetime.datetime(2026, 12, 8, 8, 37, 3, 80458, tzinfo=datetime.timezone.utc)}
+2026-12-08 08:37:17 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-12-08 08:53:02 [scrapy.utils.log] INFO: Scrapy 2.19.0 started (bot: shici)
+2026-12-08 08:53:02 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.1.3',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.5.0',
+ 'parsel': '1.11.0',
+ 'w3lib': '2.4.1',
+ 'Twisted': '26.4.0',
+ 'Python': '3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]',
+ 'pyOpenSSL': '26.4.0 (OpenSSL 4.0.2 25 Aug 2026)',
+ 'cryptography': '50.0.1',
+ 'Platform': 'Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39'}
+2026-12-08 08:53:02 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-12-08 08:53:02 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.remote_control.RemoteControl']
+2026-12-08 08:53:02 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'shici',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'FEED_EXPORT_FIELDS': 'name,author,content',
+ 'LOG_FILE': 'logs/phase4.log',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'shici.spiders',
+ 'SPIDER_MODULES': ['shici.spiders'],
+ 'TELNETCONSOLE_ENABLED': 'False'}
+2026-12-08 08:53:02 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-08 08:53:02 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware',
+ 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
+2026-12-08 08:53:02 [scrapy.middleware] INFO: Enabled item pipelines:
+['shici.pipelines.MySQLPipeline']
+2026-12-08 08:53:02 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: MySQLPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.open_spider)
+
+2026-12-08 08:53:02 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: MySQLPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.close_spider)
+
+2026-12-08 08:53:02 [py.warnings] WARNING: /usr/local/lib/python3.12/dist-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: MySQLPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(mw.process_item)
+
+2026-12-08 08:53:02 [scrapy.core.engine] INFO: Spider opened
+2026-12-08 08:53:02 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-08 08:53:02 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 43735 (job 16834-e84eb3a3448f4539a465b7d4adcdf581)
+2026-12-08 08:53:18 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-08 08:53:18 [scrapy.extensions.feedexport] INFO: Stored json feed (10 items) in: data/tangshi_mysql.json
+2026-12-08 08:53:18 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 3560,
+ 'downloader/request_count': 12,
+ 'downloader/request_method_count/GET': 12,
+ 'downloader/response_bytes': 94732,
+ 'downloader/response_count': 12,
+ 'downloader/response_status_count/200': 11,
+ 'downloader/response_status_count/301': 1,
+ 'elapsed_time_seconds': 15.836049217999971,
+ 'feedexport/success_count/FileFeedStorage': 1,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 12, 8, 8, 53, 18, 256864, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 306023,
+ 'httpcompression/response_count': 11,
+ 'item_scraped_count': 10,
+ 'items_per_minute': 40.0,
+ 'log_count/INFO': 3,
+ 'memusage/max': 81739776,
+ 'memusage/startup': 81739776,
+ 'request_depth_max': 1,
+ 'response_received_count': 11,
+ 'responses_per_minute': 44.0,
+ 'scheduler/dequeued': 12,
+ 'scheduler/dequeued/memory': 12,
+ 'scheduler/enqueued': 12,
+ 'scheduler/enqueued/memory': 12,
+ 'start_time': datetime.datetime(2026, 12, 8, 8, 53, 2, 422883, tzinfo=datetime.timezone.utc)}
+2026-12-08 08:53:18 [scrapy.core.engine] INFO: Spider closed (finished)
